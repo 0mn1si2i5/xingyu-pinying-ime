@@ -1,0 +1,1344 @@
+󷌃	兴人（合称） · the Xing people
+󷎲	问候 · greet
+󷎐	人类 · humankind
+󷌲	我 · I
+󷌱	你 · you
+󷠠	水 · water
+󷣑	的／修饰标记 · attributive marker
+󷅔	是 · be
+󷣢	和／以及 · and
+󷀪	2（二） · two
+󷀱	7（七） · seven
+󷇦	等于 · equal
+󷀩	1（一） · one
+󷚁	复数／多个 · plural
+󷏘	有／拥有 · have
+󷀫	3（三） · three
+󷘰	在……内／属于 · in / within
+󷀬	4（四） · four
+󷈠	兴球 · Xing homeworld
+󷙀	向／到 · to / toward
+󷌀	兴人 · Xing person
+󷀭	5（五） · five
+󷃒	更多／更 · more
+󷙂	为了／用于 · for / in order to
+󷙃	以／借助 · by / by means of
+󷀮	6（六） · six
+󷅁	否／否定 · no / negative
+󷚀	物体 · object
+󷁠	第…… · ordinal marker
+󷄀	量 · quantity
+󷇠	相同的 · same
+󷖐	这个／该 · this / it
+󷀨	0（零） · zero
+󷙁	从／来自 · from
+󷏆	给／给予 · give
+󷘂	消息／来信 · message
+󷆠	变化 · change
+󷙏	因为 · because
+󷘴	在……表面 · on
+󷅭	常见的／占多数的 · common
+󷘱	带有／包含 · with / containing
+󷏄	写 · write
+󷑣	开始 · begin
+󷊀	时刻 · instant / point in time
+󷚅	单个／单数 · singular
+󷙈	变成 · into / becoming
+󷎷	能 · can
+󷏈	传递 · pass / transmit
+󷌁	兴人们 · Xing people
+󷚃	所有的 · all
+󷋐	方向 · direction
+󷖑	现在的 · present
+󷏣	连接 · connect
+󷘵	不含／没有 · without
+󷅕	不是 · be not
+󷎸	不能 · cannot
+󷋣	居中的／内部的 · central / interior
+󷊙	之后的 · later
+󷌵	他／她 · they / that person
+󷐣	但 · but
+󷈎	位置 · position
+󷅲	其他 · other
+󷏀	创造 · create
+󷆀	相连／接合 · be joined
+󷃐	大的 · large
+󷙍	如果 · if
+󷃑	小的 · small
+󷣣	或／或者 · or
+󷏇	收／接受 · receive
+󷃔	最多／最 · most
+󷘡	次要属性 · secondary attribute
+󷅦	每个 · each
+󷅧	有些／至少一个 · some
+󷃓	较少／较不 · less / fewer
+󷋩	上方的 · upper / above
+󷊚	之前的 · earlier
+󷃨	小于 · less than
+󷊖	总是 · always
+󷙎	所以 · therefore
+󷊛	晚于／在……之后 · after
+󷃕	最少／最不 · least / fewest
+󷣒	名词化标记 · nominalizer
+󷄖	距离 · distance
+󷆂	靠近／离……近 · near
+󷋪	下方的 · lower / below
+󷆡	不变 · remain unchanged
+󷇡	不同的 · different
+󷘠	主要属性 · principal attribute
+󷊜	早于／在……之前 · before
+󷋬	前一个 · previous
+󷋭	后一个 · next
+󷃧	大于 · greater than
+󷣡	当……时／与此同时 · while
+󷔣	必须 · must
+󷔠	思考 · think
+󷔡	想要 · want
+󷏪	改变 · alter
+󷘀	字／词 · word / written sign
+󷛤	生物 · living organism
+󷙠	是否 · whether
+󷔑	看 · see / look
+󷘷	穿过 · through
+󷇥	约等于 · approximately equal
+󷎳	联合 · unite
+󷘃	语言 · language
+󷒺	说 · say
+󷓨	不知道 · not know
+󷒼	交流 · communicate
+󷚂	众多 · many / numerous
+󷝭	随机的 · random
+󷚋	唯一的／仅仅 · only / alone
+󷓀	回复 · reply
+󷙄	在……之间 · between
+󷘳	在……外／不属于 · outside
+󷅊	存在 · exist
+󷜷	揭示／解锁 · reveal / unlock
+󷎱	帮助 · help
+󷈥	文明 · civilization
+󷊝	未来的 · future
+󷣓	比／比较标记 · comparative marker
+󷊣	直到 · until
+󷓧	知道 · know
+󷔮	意指／称作 · mean / denote
+󷏋	移到／放置 · move / put
+󷖧	空的 · empty
+󷑢	结束 · end
+󷙆	结果 · result
+󷏒	命令／要求 · order / require
+󷏐	计算 · calculate
+󷊞	过去的 · past
+󷑧	方法 · method
+󷆃	远离／离……远 · far from
+󷙌	那么／则 · then
+󷜶	隐去 · become hidden
+󷜸	藏起／遮蔽 · conceal
+󷊗	从不 · never
+󷅋	不存在 · not exist
+󷙧	为什么 · why
+󷑤	事件 · event
+󷆰	出现／产生 · appear / arise
+󷅬	人群／群体 · group
+󷙡	什么 · what
+󷙦	哪一个 · which
+󷣠	连接词 · linking word
+󷙣	何时 · when
+󷌳	咱们／你与我 · we, including you
+󷑬	使得 · cause / make
+󷏢	使用 · use
+󷑠	动词化标记／做 · verbalizer / do
+󷖨	满的 · full
+󷏤	拆开／分离 · separate
+󷆁	分开／脱开 · come apart
+󷋤	前 · front
+󷑩	动作 · action
+󷣐	助词 · grammatical particle
+󷙇	初始状态 · initial state
+󷔓	发现 · discover
+󷙉	变自 · from a former state
+󷘓	语法 · grammar
+󷙋	无论／不论 · regardless of / whatever
+󷊆	有时 · sometimes
+󷅅	或然的／不确定的 · uncertain / contingent
+󷋧	右 · right
+󷖭	名字 · name
+󷋥	后 · back / rear
+󷙐	否则 · otherwise
+󷙨	哪里 · where
+󷙪	回答 · answer
+󷙥	多少 · how many / how much
+󷙤	如何 · how
+󷕱	学习 · learn
+󷅮	罕见的／占少数的 · rare / uncommon
+󷙊	都／均 · in every case
+󷋦	左 · left
+󷏙	善待／以礼相待 · treat well
+󷚄	序列 · sequence
+󷅄	必然的 · certain
+󷏉	拿 · take
+󷙑	当且仅当 · if and only if
+󷁰	数 · number
+󷄗	时长／时间间隔 · duration
+󷑍	来／进入 · come / enter
+󷘁	句子 · sentence
+󷔴	正确的 · correct
+󷏑	比较 · compare
+󷅨	没有一个 · none
+󷆱	消失 · disappear
+󷓩	理解 · understand
+󷑨	目的 · purpose
+󷙅	相互 · each other
+󷑎	离开／退出 · leave / exit
+󷎻	继续 · continue
+󷅀	是／肯定 · yes / affirmative
+󷌴	自己 · self
+󷑡	被／被动标记 · passive marker
+󷔨	解释 · explain
+󷏎	计数 · count
+󷓪	误解 · misunderstand
+󷔒	读 · read
+󷙢	谁 · who
+󷑄	走／步行 · walk
+󷉐	路径 · path / road
+󷎺	重复 · repeat
+󷔵	错误的 · wrong / incorrect
+󷙩	问 · ask
+󷜵	露出 · become visible
+󷃱	负的 · negative
+󷉦	行星 · planet
+󷊎	兴世纪 · Xing century
+󷖥	圆 · circle
+󷉩	恒星 · star
+󷖴	直线 · straight line
+󷄇	长度 · length
+󷊊	兴历 · Xing calendar
+󷉥	兴球的太阳 · sun of the Xing homeworld
+󷑀	运动 · move
+󷄔	温度 · temperature
+󷖦	点 · point
+󷖤	角 · angle
+󷆻	加／相加 · add
+󷠭	海洋 · ocean
+󷕠	科学 · science
+󷆼	减／相减 · subtract
+󷊄	活着 · be alive
+󷖣	线 · line
+󷇤	相似的 · similar
+󷊂	时代 · era
+󷞤	木 · wood
+󷈔	起点 · starting point
+󷋑	指引 · guide
+󷠧	液体 · liquid
+󷎠	神 · deity
+󷁡	第一 · first
+󷈓	终点 · endpoint
+󷛀	船 · boat / ship
+󷅤	部分／成员 · part / member
+󷉮	光 · light
+󷈫	区域 · region
+󷖢	图形 · geometric figure
+󷉣	宇宙 · universe
+󷄒	常数 · constant
+󷟰	火 · fire
+󷠀	热的 · hot
+󷊈	兴球公转周期 · homeworld orbital period
+󷈤	国家 · country / state
+󷏥	增大 · enlarge / increase
+󷒠	头 · head
+󷗄	小说 · novel
+󷔯	虚构事物 · fiction / imagined thing
+󷎰	手 · hand
+󷞱	气体 · gas
+󷢄	电池 · battery
+󷄆	面积 · area
+󷊍	兴历长年／凌日方位周期 · water-planet transit cycle
+󷉤	世界 · world
+󷗂	书 · book
+󷓢	领会／认识到 · realize
+󷏺	作家 · author
+󷏛	崇拜／敬神 · worship
+󷞜	农田 · farmland
+󷠁	冷的 · cold
+󷛒	动物 · animal
+󷠉	升温 · heat up
+󷅈	好的 · good
+󷋛	平行 · parallelism
+󷆐	循环 · cycle / repetition
+󷌫	成体 · adult organism
+󷏧	挖空 · hollow out
+󷊠	起源／最初 · origin
+󷃰	正的 · positive
+󷕩	物理学 · physics
+󷖶	轮廓线／边界线 · outline / boundary line
+󷡠	金属 · metal
+󷠊	降温 · cool down
+󷌂	人民／民族共同体 · a people
+󷈮	家庭作业 · homework
+󷌤	军人 · warrior / soldier
+󷞀	凸起 · protrusion
+󷞁	凹处 · recess
+󷌡	创造者 · creator
+󷋲	初级的 · basic / elementary
+󷚆	双 · dual / paired
+󷎿	发明 · invent
+󷏂	共同创作 · create jointly
+󷊇	周期 · period
+󷟑	固体 · solid
+󷋔	竖直的 · vertical
+󷞖	培育 · cultivate / raise
+󷚈	余量／额外量 · surplus / extra amount
+󷞒	孢子 · spore
+󷈢	家 · home
+󷌥	工人 · worker
+󷒃	战争 · war
+󷘇	故事 · story
+󷌙	教师 · teacher
+󷉪	星体 · celestial body
+󷊺	暗的 · dark
+󷖵	曲线 · curved line
+󷌩	朋友 · friend
+󷃘	极／极点 · pole / extremity
+󷝰	柔软的 · soft / flexible
+󷋓	水平 · horizontal
+󷠼	水面 · water surface
+󷠲	浅海 · shallow sea
+󷠱	深海 · deep sea
+󷚠	游戏 · game
+󷢀	电 · electricity
+󷗰	白色的 · white
+󷁢	第二 · second
+󷞗	绳子 · rope
+󷗳	黄绿色的 · yellow-green
+󷏦	缩小 · shrink / reduce
+󷠆	蒸发 · evaporate
+󷖳	轴 · axis
+󷖬	面 · surface / face
+󷑈	下落／下降 · fall / descend
+󷑥	重要的 · important
+󷗃	书页 · page
+󷊹	亮的 · bright
+󷌌	人口 · population
+󷔭	假说 · hypothesis
+󷝨	随机事件 · chance event
+󷏗	完成 · complete
+󷊓	兴日 · Xing day
+󷅱	军队 · army
+󷡐	冰 · ice
+󷖮	图表 · chart / table
+󷒿	发言者／发言人 · speaker / spokesperson
+󷆴	变体 · variant
+󷘑	后文／下一页 · following text / next page
+󷒂	和平相处 · be at peace
+󷟐	土 · soil / earth
+󷋕	正交的／垂直的 · perpendicular
+󷈰	城 · city
+󷋫	外围的／靠边的 · peripheral
+󷈉	自然界 · nature
+󷞃	契合／吻合 · fit together
+󷌚	学生 · student
+󷌞	宇航员 · astronaut
+󷅌	传统的／沿袭旧习的 · traditional
+󷏝	居家休息 · rest at home
+󷌸	寿命 · lifespan
+󷌬	幼体 · juvenile
+󷈊	建筑 · building
+󷏔	建设 · build / construct
+󷈳	开放的 · open
+󷔷	不喜欢／厌恶 · dislike
+󷔤	想法 · idea
+󷒸	感谢 · thank
+󷒁	战斗 · fight
+󷑙	扁 · flat / flattened
+󷒆	攻击 · attack
+󷌪	敌人 · enemy
+󷑹	机器 · machine
+󷐪	杀 · kill
+󷑦	次要的／可选的 · optional / secondary
+󷒀	武器 · weapon
+󷈭	海岸 · coast
+󷞐	海草 · seagrass
+󷞘	海藻 · marine algae
+󷋴	深度 · depth
+󷠍	温的 · warm
+󷑒	航行 · sail
+󷟟	火山 · volcano
+󷟷	点燃 · ignite
+󷔶	喜欢／喜爱 · like / be fond of
+󷐰	猛兽 · fierce beast
+󷜴	生长 · grow
+󷢃	电器 · electrical appliance
+󷟨	在陆地行进 · travel over land
+󷔪	相信 · believe
+󷔬	猜测／推想 · conjecture
+󷞦	砍伐 · fell trees
+󷕥	试验／实验 · experiment / test
+󷌭	祖先 · ancestor
+󷑪	禁止 · forbid
+󷞰	空气 · air
+󷈀	空间／地方 · place
+󷁣	第三 · third
+󷔲	简单的 · simple
+󷋯	高等的／高级的 · higher / advanced
+󷖿	艺术 · art
+󷃟	节省 · conserve / economize
+󷎹	尝试 · try
+󷗍	诗 · poem
+󷗈	观众／读者 · audience member
+󷋚	逆向的 · reversed
+󷈵	锁 · lock
+󷐨	阻止／阻碍 · block / prevent
+󷈋	附近／近旁 · vicinity
+󷈏	陆地 · land
+󷛃	飞船 · spacecraft
+󷓱	食物 · food
+󷛔	饲养 · raise animals
+󷛞	养殖食用鱼 · farmed current-dwelling fish
+󷛐	鱼 · fish
+󷚡	一局游戏 · game session
+󷂓	三角形 · triangle
+󷑇	上升 · rise / ascend
+󷗩	上色 · color / paint
+󷅒	虚构的／不实的 · fictional / unreal
+󷞄	粗糙的／不平的 · rough / uneven
+󷓃	丑的 · ugly
+󷁻	丙 · third item
+󷋠	西 · west
+󷔧	主题 · subject / theme
+󷊋	节庆 · festival
+󷁺	乙 · second item
+󷖾	书画用的平面 · writing or drawing surface
+󷐀	买 · buy
+󷘅	分句 · clause
+󷉴	云 · cloud
+󷆣	交换 · exchange
+󷆨	交易 · trade
+󷏜	交配 · mate
+󷑱	产品 · product
+󷍤	亲代 · parent generation
+󷙭	什么样的 · what kind of
+󷘒	介绍／指南 · guide / instructions
+󷝲	付款 · pay
+󷝵	价格 · price
+󷚩	解谜任务 · puzzle / challenge
+󷎾	仿制／复制 · copy / reproduce
+󷘈	传说 · legend
+󷑔	伸展 · extend / stretch
+󷄅	体积 · volume
+󷆄	余弦 · cosine
+󷅰	例子 · example
+󷋨	侧面的 · lateral / side
+󷏓	保存 · save / preserve
+󷒇	保护 · protect
+󷏡	修复 · repair
+󷁨	倒数第N · nth from the end
+󷁩	倒数第一 · last
+󷁫	倒数第三 · third from last
+󷁪	倒数第二 · second from last
+󷝴	值／价值相当于 · be worth
+󷖽	绘制／写画 · draw / inscribe
+󷔗	做梦 · dream
+󷓄	健康的 · healthy
+󷍪	儿子 · son
+󷍫	兄弟 · brother
+󷢟	充电 · charge
+󷚳	游戏关卡 · game level
+󷙒	关系 · relationship
+󷊑	兴分 · Xing minute
+󷊒	兴时 · Xing hour
+󷊉	兴秒 · Xing second
+󷌛	养殖者 · animal breeder
+󷈃	内部 · interior
+󷈬	内陆 · inland
+󷢒	冰箱 · refrigerator
+󷑘	门／出入口 · doorway
+󷘆	函数 · function
+󷏻	分享 · share
+󷏸	创意 · creative idea
+󷏷	创造物 · creation
+󷜢	刺客 · assassin
+󷘐	前文 · preceding text
+󷑷	功能 · function
+󷐫	加害他人 · harm someone
+󷘖	动词 · verb
+󷕫	化学 · chemistry
+󷋜	北 · north
+󷐭	医生 · physician
+󷉹	升空 · take flight
+󷗫	单色的 · monochromatic
+󷏿	卖 · sell
+󷕬	历史学 · history
+󷒥	悲伤 · sadness
+󷆵	原形／原版 · original form
+󷅃	反对／撤去支撑 · oppose; withdraw support
+󷆢	取代 · replace
+󷐥	取消标记 · unmark
+󷘋	受事／动作承受者 · patient
+󷙓	受到影响 · be affected
+󷓰	口 · mouth
+󷌯	死者 · deceased person
+󷞥	叶 · leaf
+󷓵	吃 · eat
+󷅆	合法的 · lawful
+󷌅	同行团体／行会 · trade association
+󷌺	班级 · class
+󷘗	名词 · noun
+󷌮	后代 · descendants
+󷒢	后脑 · back of the head
+󷒾	听者／受话人 · addressee
+󷓶	呕吐 · vomit
+󷔁	品尝／辨味 · taste
+󷆧	商人 · merchant
+󷅍	求变的 · open to change
+󷈷	上锁 · lock
+󷂔	四边形 · quadrilateral
+󷜡	缠绕 · coil around
+󷎑	地球 · Earth
+󷕨	地理学 · geography
+󷋰	下等的／低阶的 · inferior
+󷅉	坏的 · bad
+󷝯	坚硬的 · hard
+󷈛	塔 · tower
+󷐬	填满 · fill
+󷔱	困难的 · difficult
+󷈂	外部 · exterior
+󷃞	增加支出 · increase spending
+󷗨	多彩的 · multicolored
+󷇩	常见的 · common
+󷃠	大数 · large number
+󷝬	大概率的 · likely
+󷡳	预言中的大风暴 · prophesied great storm
+󷉠	天空 · sky
+󷕳	天文学 · astronomy
+󷚫	奖品 · prize
+󷍭	女儿 · daughter
+󷌋	奴隶 · slave
+󷒬	困惑 · puzzlement
+󷍮	姐妹 · sister
+󷖰	姿势 · posture
+󷒮	逗乐 · amuse
+󷍥	子代 · offspring
+󷅡	仓库 · storehouse
+󷕻	学校 · school
+󷕡	科学家 · scientist
+󷈶	守卫 · guard
+󷚰	解出 · solve
+󷌾	贵族 · noble
+󷛜	宠物 · pet
+󷍣	家庭 · family
+󷉑	管道 · pipe
+󷅣	罐／筒形容器 · canister
+󷆆	稠密的／紧密的 · dense
+󷆩	富裕的 · wealthy
+󷔰	看法 · opinion
+󷌻	对手 · opponent
+󷈴	封闭的 · closed
+󷃡	正的纯小数 · positive fraction below one
+󷝫	小概率的 · unlikely
+󷇪	罕见的 · uncommon
+󷌈	就业者 · employed person
+󷐯	受害者／受损对象 · victim
+󷛕	屠宰 · slaughter
+󷟕	山 · mountain
+󷏹	工作室 · studio
+󷑰	工具 · tool
+󷌖	机械技师 · mechanic
+󷈕	工厂 · factory
+󷚉	减益／减量 · penalty
+󷈄	市场 · market
+󷔥	希望 · hope
+󷎴	帮助者 · helper
+󷠬	干的 · dry
+󷞅	平滑的 · smooth
+󷚨	平局 · draw
+󷖻	平面 · plane
+󷊘	年龄 · age
+󷒤	幸福的／高兴的 · happy
+󷝪	幸运的 · fortunate
+󷢂	开关 · switch
+󷢓	电动机 · electric motor
+󷡸	弯的 · curved
+󷃝	弱的 · weak
+󷃜	强的 · strong
+󷘔	形容词 · adjective
+󷊾	影 · shadow
+󷒯	心脏 · heart
+󷓡	忘记 · forget
+󷚬	好玩／乐在其中 · enjoyment
+󷔘	忽略／漏看 · overlook
+󷔩	怀疑 · doubt
+󷔫	个性 · individuality
+󷍠	性别 · sex
+󷏲	强度／能力大小 · strength
+󷒵	恋人 · lover
+󷒪	恐惧的 · afraid
+󷓌	痛苦的 · distressed
+󷒣	情感 · emotion
+󷓋	惊讶的 · surprised
+󷓥	愚蠢的 · foolish
+󷒦	愤怒的 · angry
+󷍢	成婚 · marriage
+󷒎	战胜 · prevail
+󷒏	战败 · be defeated
+󷈸	开锁 · unlock
+󷏬	磨尖 · sharpen
+󷓁	指责／指出错误 · reproach
+󷏁	批量制造 · mass-produce
+󷏖	保护／抚育 · protect; nurture
+󷛥	清除废物 · dispose of waste
+󷏕	抱 · embrace; hold
+󷏍	拉 · pull
+󷐩	不欢迎 · be unwelcoming
+󷓸	拌菜／混合菜肴 · mixed dish
+󷑐	按 · press
+󷑻	按钮 · button
+󷛖	捕猎 · hunt
+󷑸	损坏／失灵 · break down
+󷑓	探索 · explore
+󷚌	获得 · acquire
+󷏌	推 · push
+󷓇	隐瞒的／狡诈的 · deceptive
+󷚍	交出财物 · give up property
+󷐤	摧毁 · destroy
+󷑑	撞击／重压 · strike; bear down on
+󷎼	支撑／支持 · support
+󷝳	收款 · receive payment
+󷠎	变暖／好转 · warm up; improve
+󷏨	改进 · improve
+󷏊	放下 · put down
+󷈌	指挥中心 · command center
+󷕰	教导 · teach
+󷘕	数词 · numeral
+󷏽	数学 · mathematics
+󷄁	数据 · data
+󷈐	充满的空间 · occupied space
+󷅘	整数 · integer
+󷘎	文字的一行 · line of text
+󷑗	新来者 · newcomer
+󷊡	新的 · new
+󷘌	施事／动作发出者 · agent
+󷌉	无业者 · unemployed person
+󷌽	无人的／自动的 · unoccupied; automatic
+󷒩	无情绪的 · unemotional
+󷅎	无意义的话 · nonsense
+󷗷	无色的 · colorless
+󷘶	无限的 · unbounded
+󷊢	旧的 · old
+󷊁	时段 · interval of time
+󷓤	智慧的 · wise
+󷊟	最后 · last
+󷌼	有人的／需人操作的 · occupied; manually operated
+󷠫	湿的／有水的 · wet
+󷛢	有生命的 · alive
+󷗶	有色的 · colored
+󷘲	有限的 · finite
+󷈍	机场 · airfield
+󷈱	村 · village
+󷞢	果实 · fruit
+󷇨	理想的／最适合的 · ideal
+󷏃	标示 · mark
+󷘄	标题 · title
+󷞠	树 · tree
+󷞕	草 · grass
+󷞧	树林 · grove
+󷛇	桨 · oar
+󷚪	棋类游戏 · board game
+󷞡	森林 · forest
+󷞑	植物 · plant
+󷝩	概率 · probability
+󷒫	觉得好笑的 · amused
+󷋙	正前方 · forward
+󷆅	正弦 · sine
+󷒊	武力优势 · military advantage
+󷒋	武力劣势 · military disadvantage
+󷊅	死亡 · death
+󷛣	死的 · dead
+󷍬	母亲 · mother
+󷜣	毒 · poison; venom
+󷌹	毕业生 · graduate
+󷌊	民众 · the public
+󷞲	气泡 · bubble
+󷉲	水蒸气 · water vapor
+󷊌	水行星凌日周期 · Water Planet transit period
+󷊃	永恒 · eternity
+󷒻	沉默的 · silent
+󷟘	沙 · sand
+󷟡	沙漠 · desert
+󷐡	治疗 · treat
+󷑫	法律 · law
+󷡰	波 · wave
+󷠳	表层海 · surface ocean
+󷏏	测量 · measure
+󷡱	巨浪 · large wave
+󷠨	海底 · seabed
+󷠰	海沟 · ocean trench
+󷓾	消化 · digest
+󷠽	涨潮 · rising tide
+󷠺	液态的 · liquid
+󷠴	深层海域 · deep ocean
+󷌨	探险者 · explorer
+󷔳	爱恋 · love
+󷔢	渴望 · long for
+󷠻	游 · swim
+󷚥	游戏分数 · score
+󷠡	漩涡 · vortex
+󷛄	潜艇 · submarine
+󷠿	潮汐 · tide
+󷟺	烟 · smoke
+󷓴	烹饪 · cook
+󷟳	爆炸 · explosion
+󷍩	父亲 · father
+󷗅	牌 · playing card
+󷚇	财物 · possession
+󷝀	鳞片／微粒 · scale; particle
+󷚎	属性 · attribute
+󷌜	猎人 · hunter
+󷌿	王 · monarch
+󷏚	玩 · play
+󷌣	玩家 · player
+󷜳	珊瑚 · coral
+󷜱	珊瑚礁 · coral reef
+󷕭	生物学 · biology
+󷓅	生病的 · ill
+󷕄	生育／产卵 · give birth; lay eggs
+󷁹	甲 · person A
+󷢚	电容器 · capacitor
+󷢁	电灯 · electric lamp
+󷢌	电脑 · computer
+󷢋	电视 · television
+󷢑	电话 · telephone
+󷛅	登陆艇 · landing craft
+󷚊	皮肤 · skin
+󷍯	抚育者 · caregiving parent
+󷖹	盘 · plate
+󷡹	直的 · straight
+󷇢	完全相同的 · identical
+󷏞	接触 · touch
+󷅐	真实的 · real
+󷔐	眼 · eye
+󷔕	睡眠 · sleep
+󷟗	岩石 · rock
+󷟙	石球／圆石 · stone ball
+󷏩	使变差／降级 · degrade
+󷑃	碰撞 · collide
+󷑖	碰撞物 · colliding body
+󷎵	礼物 · gift
+󷞣	种子 · seed
+󷅯	种类 · kind
+󷆇	稀疏的 · sparse
+󷏫	维持 · maintain
+󷖠	符号／图记 · symbol
+󷅢	箱子 · box
+󷗁	章节 · chapter
+󷗲	红色的 · red
+󷔦	铭记 · remember fondly
+󷅥	组成成分／次级部分 · subcomponent
+󷑋	控制／支配 · control
+󷋢	维／维度 · dimension
+󷗵	草绿色的 · grass-green
+󷇣	特产／地方特有物 · local specialty
+󷔆	美味的 · delicious
+󷓂	美的 · beautiful
+󷘉	翻译 · translate
+󷛱	翼 · wing
+󷙫	考试 · examination
+󷌄	职业 · occupation
+󷈣	聚落 · settlement
+󷛙	肉 · flesh; meat
+󷕐	鳃 · gill
+󷓽	胃 · stomach
+󷏱	能力／本领 · ability
+󷓠	脑 · brain
+󷒡	脸 · face
+󷊤	自……以来 · since
+󷛁	操船人 · boat operator
+󷗇	艺术家 · artist
+󷌠	英雄／主角 · hero; protagonist
+󷜤	药 · medicine
+󷓉	说谎者 · liar
+󷜠	蛇 · snake
+󷑕	蜷缩 · curl up
+󷒰	血液 · blood
+󷗊	表演 · perform
+󷏠	表达想法 · express an idea
+󷗠	表面 · surface
+󷋡	东 · east
+󷏅	覆盖 · cover
+󷔔	观察者 · observer
+󷋒	规则 · rule
+󷔙	视野 · field of view
+󷗐	视频 · video
+󷌗	讲解者 · explainer
+󷘏	字形部件／字根 · glyph component
+󷓆	诚实的 · honest
+󷓈	诚实者 · truthful person
+󷕮	语言学 · linguistics
+󷟖	海底洞穴 · subseafloor cavern
+󷝧	贝类 · shellfish
+󷝡	财富／财宝 · riches
+󷆫	货币 · money
+󷆪	贫穷的 · poor
+󷑲	资源 · resource
+󷚱	赢 · win
+󷅖	赢家 · winner
+󷗮	珊瑚色／赤金色 · coral-colored
+󷕃	冲刺 · dash
+󷑁	路径 · path
+󷌍	身体 · body
+󷠣	转动 · turn
+󷚲	输 · lose
+󷅗	输家 · loser
+󷂑	边 · side; edge
+󷑏	迁居 · relocate
+󷅇	违法的 · unlawful
+󷠾	退潮 · falling tide
+󷎽	选中 · select
+󷏴	选项 · option
+󷗴	透明的 · transparent
+󷎶	道别 · say goodbye
+󷒹	道歉 · apologize
+󷆲	剩余／留下 · remain
+󷈯	邻家 · neighboring home
+󷍡	配偶 · spouse
+󷔖	醒来 · wake up
+󷐦	擦除 · erase
+󷡢	金 · gold
+󷗯	金黄色 · golden yellow
+󷡫	钥匙 · key
+󷡥	铁 · iron
+󷡤	铜 · copper
+󷡣	银 · silver
+󷈙	银行 · bank
+󷓳	锅 · cooking pot
+󷉭	闪电 · lightning
+󷖪	闭合图形 · closed figure
+󷙬	问题／问句 · question
+󷋮	宽度 · width
+󷐠	逆转／撤销 · undo; reverse
+󷐧	阻止移动／固定 · immobilize
+󷜐	陆生动物 · land animal
+󷟒	陷阱 · trap
+󷔇	难吃的 · unpalatable
+󷒱	雄器 · male reproductive organ
+󷍦	雄性 · male
+󷍧	雌性 · female
+󷠸	雨 · rain
+󷉵	降雪 · snowfall
+󷑉	静止 · at rest
+󷇫	不合适的 · unsuitable
+󷒽	预测 · predict
+󷌔	领袖 · leader
+󷗧	颜色 · color
+󷡴	风 · wind
+󷛂	飞机 · airplane
+󷛲	飞行 · fly
+󷛚	飞鱼 · flying fish
+󷌝	飞行员 · pilot
+󷓼	食客 · diner
+󷓷	汤／液体食物 · soup
+󷓿	饱的 · full
+󷔀	饿的 · hungry
+󷈲	首都 · capital city
+󷛈	驾驶 · operate a vehicle
+󷑌	骑 · ride
+󷝮	骰子 · die
+󷋘	前后方向 · front-to-back direction
+󷋳	高度 · height
+󷋱	高级的 · advanced
+󷜀	鳍 · fin
+󷛰	鸟 · bird
+󷗱	黑色的 · black
+󷓲	齿 · tooth
+󷆶	乘法 · multiplication
+󷝐	质子 · proton
+󷝇	中子 · neutron
+󷝉	化学元素 · chemical element
+󷢇	电荷 · electric charge
+󷆗	轨道 · orbit
+󷆺	7ⁿ／七的幂 · power of seven
+󷄌	质量 · mass
+󷂂	1/2／二分之一 · one half
+󷖺	半径 · radius
+󷝏	电子 · electron
+󷀳	3×7／二十一 · twenty-one
+󷄉	π／圆周率 · pi
+󷃖	无穷大 · infinity
+󷄙	兴米／兴制长度单位 · Xing length unit
+󷢕	电荷量 · quantity of charge
+󷄡	兴千克／兴制质量单位 · Xing mass unit
+󷢠	电流 · electric current
+󷆷	除法 · division
+󷀴	4×7／二十八 · twenty-eight
+󷀵	5×7／三十五 · thirty-five
+󷑊	绕行一周 · complete one orbit
+󷄥	引力 · gravity
+󷌷	牧民 · herder
+󷠯	淡水 · fresh water
+󷄈	角度 · angle measure
+󷀢	2/7／七分之二 · two sevenths
+󷀣	3/7／七分之三 · three sevenths
+󷋟	背阳方向 · anti-sunward direction
+󷈹	半球 · hemisphere
+󷝅	原子 · atom
+󷟚	柱／支柱 · pillar
+󷢘	电线 · electrical wire
+󷄄	单位 · unit of measure
+󷀲	2×7／十四 · fourteen
+󷀺	2×7²／九十八 · ninety-eight
+󷀦	6/7／七分之六 · six sevenths
+󷀹	7²／四十九 · forty-nine
+󷌘	贤者／高等学位称号 · sage; advanced academic title
+󷄫	兴制水温标度 · Xing water-based temperature scale
+󷢖	兴库仑／兴制电荷单位 · Xing charge unit
+󷄍	力 · force
+󷄨	势能 · potential energy
+󷎀	天人／水面倒影 · sky person; reflection
+󷠋	沸点 · boiling point
+󷠢	水流 · water current
+󷋞	向阳方向 · sunward
+󷄕	热能 · thermal energy
+󷠅	熔化 · melt
+󷢙	电压 · voltage
+󷢅	电路 · electric circuit
+󷀤	4/7 · four sevenths
+󷀶	42 · forty-two
+󷁁	343 · three hundred forty-three
+󷇧	不等于 · is not equal to
+󷞓	藻农 · algae farmer
+󷠌	熔点／凝固点 · melting or freezing point
+󷠃	凝固 · solidify
+󷄧	动能 · kinetic energy
+󷄓	压强 · pressure
+󷝆	原子核 · atomic nucleus
+󷑅	吸引 · attract
+󷎣	神恩 · divine favor
+󷢉	导体 · electrical conductor
+󷂊	平方 · square
+󷑆	排斥 · repel
+󷠂	汽化 · vaporize
+󷠄	液化 · condense
+󷟹	黑曜石 · obsidian
+󷈑	空处 · empty space
+󷠤	自转 · rotate in place
+󷎃	玻璃 · glass
+󷄊	速率 · speed
+󷀡	1/7 · one seventh
+󷀜	4/49 · four forty-ninths
+󷀥	5/7 · five sevenths
+󷁅	1715 · one thousand seven hundred fifteen
+󷀾	294 · two hundred ninety-four
+󷄟	兴米每兴秒 · Xing meter per Xing second
+󷄪	兴制压强单位 · Xing unit of pressure
+󷄤	兴制力单位 · Xing unit of force
+󷞚	农藻 · cultivated food algae
+󷡑	冰原 · ice field
+󷖯	几何学 · geometry
+󷄏	加速度 · acceleration
+󷕪	力学 · mechanics
+󷄋	动量 · momentum
+󷄚	平方兴米 · square Xing meter
+󷟲	燃料 · fuel
+󷈅	笼子 · cage
+󷎨	神域 · divine realm
+󷞔	育藻盘 · algae-growing tray
+󷜲	大兴礁 · Great Xing Reef
+󷌕	部属／追随者 · subordinate or follower
+󷆈	密度 · density
+󷌶	获选者 · chosen person
+󷉡	恒星系 · star system
+󷎩	教士 · priest
+󷎧	宗教团体 · religious community
+󷃗	无穷小 · infinitesimal
+󷜦	盐 · salt
+󷟛	水泥 · cement
+󷍃	灵魂 · soul
+󷊴	焦点 · focal point
+󷟠	煤 · coal
+󷟱	灰烬 · ash
+󷛆	游牧住船 · nomad's houseboat
+󷈒	环 · ring
+󷞻	真空 · vacuum
+󷠪	石油 · petroleum
+󷄎	能量 · energy
+󷝥	贝壳 · shell
+󷂃	三分之一 · one third
+󷀙	1/49 · one forty-ninth
+󷀑	1/343 · one three-hundred-and-forty-third
+󷁄	1372 · one thousand three hundred seventy-two
+󷀼	196 · one hundred ninety-six
+󷀚	2/49 · two forty-ninths
+󷀒	2/343 · two three-hundred-and-forty-thirds
+󷁆	2058 · two thousand fifty-eight
+󷀽	245 · two hundred forty-five
+󷁂	686 · six hundred eighty-six
+󷀛	3/49 · three forty-ninths
+󷀓	3/343 · three three-hundred-and-forty-thirds
+󷀻	147 · one hundred forty-seven
+󷁃	1029 · one thousand twenty-nine
+󷀔	4/343 · four three-hundred-and-forty-thirds
+󷀕	5/343 · five three-hundred-and-forty-thirds
+󷀝	5/49 · five forty-ninths
+󷀖	6/343 · six three-hundred-and-forty-thirds
+󷀞	6/49 · six forty-ninths
+󷆓	延后两位循环 · repetend after two places
+󷆔	延后三位循环 · repetend after three places
+󷆒	延后一位循环 · repetend after one place
+󷄘	自然对数的底 e · Euler's number
+󷅓	虚数单位 i · imaginary unit
+󷋁	光谱 · spectrum
+󷗡	毛发 · hair
+󷚴	一着／一步 · move
+󷢲	一组叉形物 · group of fork objects
+󷉫	凌日 · planetary transit
+󷎦	不信神 · disbelieve in gods
+󷇭	不等式 · inequality
+󷁳	丙数 · third variable
+󷡀	中性的 · neutral
+󷁲	乙数 · second variable
+󷂕	五边形 · pentagon
+󷊷	光学介质 · optical medium
+󷢸	叉形物引擎 · fork-fuel engine
+󷘊	依此重复 · repeat in the same manner
+󷌆	聘用 · hire
+󷏵	仿制品 · copy
+󷑴	使用寿命 · service life
+󷆾	放大倍数 · scale factor
+󷢽	借引擎跃起 · make an engine-powered jump
+󷆭	催化剂 · catalyst
+󷊻	镜像 · mirror image
+󷈈	墓地 · burial or memorial ground
+󷊶	光子 · photon
+󷕸	光学 · optics
+󷊵	光波 · light wave
+󷋀	光线 · ray of light
+󷊲	光速 · speed of light
+󷊱	入射角 · angle of incidence
+󷕢	公式 · formula
+󷂖	六边形 · hexagon
+󷢔	兴制电感单位 · Xing unit of inductance
+󷕴	兴人学 · Xing anthropology
+󷍨	兴人第三性 · third Xing sex
+󷢝	兴制电压单位 · Xing unit of voltage
+󷊳	兴光年 · Xing light-year
+󷄠	兴制动量单位 · Xing unit of momentum
+󷄬	兴制绝对温标 · Xing absolute temperature scale
+󷢢	兴制电流单位 · Xing unit of current
+󷢜	兴制电阻单位 · Xing unit of resistance
+󷄂	兴制数据单位 · Xing data unit
+󷢞	兴制电容单位 · Xing unit of capacitance
+󷄦	兴制能量单位 · Xing unit of energy
+󷟢	兴制磁通密度单位 · Xing unit of magnetic flux density
+󷉧	内侧行星 · interior planet
+󷉨	外侧行星 · exterior planet
+󷄩	兴制功率单位 · Xing unit of power
+󷟦	兴制磁通单位 · Xing unit of magnetic flux
+󷖱	具象画 · representational picture
+󷝔	有质量粒子 · massive particle
+󷈧	养贝场 · shellfish farm
+󷗤	内表面／内皮层 · inner surface or skin layer
+󷕷	军事学 · military science
+󷒌	军旗 · military standard
+󷈖	军营 · military camp
+󷔄	农藻味的 · tasting of food algae
+󷡓	寒极冰区 · cold polar ice region
+󷡔	企鹅类 · penguin-like bird
+󷡒	冰山 · iceberg
+󷡕	冰水混合物 · ice–water mixture
+󷡘	冰雹 · hail
+󷏭	净化 · purify
+󷚧	扣分 · deduct points
+󷠇	凝华 · deposition
+󷝃	分子 · molecule
+󷅙	非整数 · noninteger
+󷑳	副产品 · by-product
+󷄐	功率 · power
+󷍆	加冕／即位 · be crowned
+󷚦	加分 · award points
+󷑂	变速 · change speed
+󷆤	化学能 · chemical energy
+󷈚	医院 · hospital
+󷠈	升华 · sublimation
+󷠵	半咸水 · brackish water
+󷖩	部分填充的 · partly filled
+󷄛	立方兴米 · cubic Xing meter
+󷋝	南 · south
+󷕶	博弈论 · game theory
+󷛓	卵 · egg
+󷏶	原件 · original
+󷌧	厨师 · cook
+󷜰	分叉 · fork
+󷢵	叉形物粒子 · fork-object particle
+󷢷	叉形物转化 · fork-object transformation
+󷢼	叉形物所在地 · fork-object site
+󷢻	叉形物燃料 · fork-object fuel
+󷢳	叉形物全体 · all fork objects and derivatives
+󷢱	叉形物衍生体 · fork-object derivative
+󷢴	叉形物色 · fork-object color
+󷢹	叉形物采集者 · fork-object gatherer
+󷢰	叉形物 · fork object
+󷒈	格挡 · parry
+󷐢	反射 · reflect
+󷝒	化学反应 · chemical reaction
+󷆥	化学物质 · chemical substance
+󷌟	不喜艺术的族群 · art-averse people
+󷈟	发电厂 · power station
+󷆸	乘方 · raise to a power
+󷊽	变亮 · brighten
+󷏟	施展魔法／变戏法 · perform magic
+󷊿	变暗 · darken
+󷄑	变量 · variable
+󷞙	可分裂的食用藻 · dividing food algae
+󷄰	右操作数 · right operand
+󷌰	受精卵 · fertilized egg
+󷎥	信徒 · believer
+󷝈	同位素 · isotope
+󷡃	含溶质的 · containing solute
+󷕯	哲学 · philosophy
+󷆿	商 · quotient
+󷗋	喜剧 · comedy
+󷒴	器官 · organ
+󷟞	固态的 · solid
+󷎤	神授者 · divinely gifted person
+󷈁	坐标 · coordinates
+󷘘	基因 · gene
+󷗬	兴人红外线 · Xing infrared
+󷗣	外表面／外皮层 · outer surface or skin layer
+󷜑	多足小动物 · small joint-legged animal
+󷓊	头盔 · helmet
+󷝊	夸克 · quark
+󷌐	奴役 · enslave
+󷌏	奴隶所受限制 · restrictions of slavery
+󷈇	繁育场 · hatching ground
+󷏾	孵化 · hatch
+󷅏	实数 · real number
+󷜒	寄生虫 · parasite
+󷒄	对战 · compete against
+󷆹	求对数 · take a logarithm
+󷇅	对数值 · logarithm
+󷎄	镜像对称的 · mirror-symmetric
+󷖷	对角线 · diagonal
+󷟴	导热体 · thermal conductor
+󷒍	将军 · general
+󷛛	宠物礁鱼 · pet reef fish
+󷝠	硬壳 · protective shell
+󷛗	屠夫 · butcher
+󷄯	左操作数 · left operand
+󷌎	巨人 · giant
+󷞂	巨齿鱼 · large-toothed predatory fish
+󷇇	差 · difference
+󷇈	差值／变化量 · difference or change
+󷗦	帆 · sail
+󷗥	帆船 · sailing vessel
+󷈆	帝国 · empire
+󷇂	幂 · power
+󷅫	算术平均数 · arithmetic mean
+󷇃	平方根 · square root
+󷃦	幼贝 · shellfish larva
+󷉰	彩虹 · rainbow
+󷃚	求导 · differentiate
+󷃛	微积分 · calculus
+󷇆	总和 · sum
+󷗌	悲剧 · tragedy
+󷆬	惯性 · inertia
+󷗎	戏剧演出 · dramatic performance
+󷒅	竞技场 · arena
+󷐮	手术 · surgery
+󷟔	排除陷阱 · clear traps
+󷊰	折射 · refraction
+󷉶	抛出 · throw
+󷑺	废品 · broken equipment
+󷖲	抽象画 · abstract picture
+󷏮	掺入杂质 · introduce impurities
+󷢐	放电 · discharge electricity
+󷎪	礼拜场所／教堂 · place of worship
+󷈘	教室 · classroom
+󷖫	开放图形 · open figure
+󷄃	数据量 · amount of data
+󷅩	四十九分之一 · one forty-ninth
+󷋖	斜向的 · oblique
+󷖸	网格 · grid
+󷏳	无理数 · irrational number
+󷝕	无质量粒子 · massless particle
+󷊼	明暗交界的 · between light and dark
+󷉢	星系 · galaxy
+󷏯	暗杀 · assassinate
+󷖼	曲面 · curved surface
+󷔉	复合口味的 · mixed in flavor
+󷏰	有理数 · rational number
+󷜧	甲壳蛇 · armored snake
+󷎁	望远镜 · telescope
+󷡄	纯净的 · pure
+󷑶	机器后台 · machine background system
+󷑵	显示窗口 · display window
+󷍄	特权 · privilege
+󷉳	极光 · aurora
+󷅪	界限 · bound
+󷔃	果味的 · fruity
+󷝦	含甜汁的硬壳果 · sweet, hard-shelled fruit
+󷝎	核嬗变 · nuclear transmutation
+󷝓	核反应堆 · nuclear reactor
+󷝁	核能 · nuclear energy
+󷊸	粒子辐射 · particle radiation
+󷚢	棋子 · game piece
+󷚣	棋盘／游戏盘 · game board
+󷒐	尖的 · pointed
+󷈝	平台 · platform
+󷄲	概率论 · probability theory
+󷛑	死鱼 · dead fish
+󷇀	比值／比例 · ratio or proportion
+󷞼	气态的 · gaseous
+󷞴	氘 · deuterium
+󷞵	氚 · tritium
+󷞺	氡 · radon
+󷞳	氢 · hydrogen
+󷞹	氦 · helium
+󷞶	氧 · oxygen
+󷏼	氧化剂 · oxidizing agent
+󷞷	氮 · nitrogen
+󷞸	氯 · chlorine
+󷕑	水体增氧机 · water aerator
+󷉷	海天线 · sea horizon
+󷛘	似章鱼的水生动物 · octopus-like animal
+󷉬	水行星凌日与土行星冲日 · water-planet transit and earth-planet opposition
+󷡡	汞 · mercury
+󷈩	河口 · estuary
+󷎢	诸神 · the gods
+󷡶	振动 · oscillate
+󷡵	波长 · wavelength
+󷡲	巨浪 · giant wave
+󷈜	海床下方 · beneath the seabed
+󷛟	役鱼 · draft or riding fish
+󷈦	淡水湖 · freshwater lake
+󷠷	河流 · river
+󷜥	淡水中毒 · freshwater sickness
+󷠶	淡水鱼 · freshwater fish
+󷚮	游戏扩展内容 · downloadable game content
+󷚤	游戏机 · game machine
+󷆦	溶解 · dissolve
+󷆮	演化 · evolve
+󷠹	瀑布 · waterfall
+󷓹	明火烤食 · flame-roasted food
+󷟶	热值 · calorific value
+󷎡	冷热双神 · the hot and cold deities
+󷟵	热学 · thermal physics
+󷟝	热喷口 · thermal vent
+󷟧	熔岩 · lava
+󷈡	熔炉 · furnace
+󷟸	燃点 · ignition temperature
+󷗆	牌堆 · deck of cards
+󷖡	图像 · image
+󷛠	猎鱼 · hunting fish
+󷛳	食鱼海鸟 · fish-eating seabird
+󷍉	王储 · heir to the throne
+󷝢	珍珠 · pearl
+󷁱	甲数 · first variable
+󷢏	放电鱼 · electric fish
+󷕲	电学 · science of electricity
+󷢆	电感器 · inductor
+󷢤	电感 · inductance
+󷢡	电流强度 · electric current
+󷢎	电炉 · electric stove
+󷢗	电阻器 · resistor
+󷢍	电磁作用 · electromagnetism
+󷢈	电能 · electrical energy
+󷢊	电蛇 · electric snake
+󷢣	电容 · capacitance
+󷢛	电阻 · electrical resistance
+󷍀	皇帝 · emperor
+󷍊	皇储 · imperial heir
+󷚭	益智游戏 · puzzle game
+󷕹	相对论 · relativity
+󷝣	盾 · shield
+󷈗	研究所 · research institute
+󷕦	实验者 · experimenter
+󷝋	硫 · sulfur
+󷗒	针 · needle
+󷡁	碱性的 · basic or alkaline
+󷝌	碳 · carbon
+󷟜	磁体 · magnet
+󷟤	磁感线 · magnetic field line
+󷟣	磁通密度 · magnetic flux density
+󷟥	磁通量 · magnetic flux
+󷝍	磷 · phosphorus
+󷓣	神经 · nerve
+󷝄	离子 · ion
+󷝑	谷粉／种子粉 · seed flour
+󷕣	研究 · investigate
+󷆽	积 · product
+󷃙	积分 · integrate
+󷋗	三维的 · three-dimensional
+󷂋	立方 · cube
+󷇄	立方根 · cube root
+󷈞	政府 · government
+󷌢	官员 · government official
+󷇬	等式 · equality or equation
+󷄱	算术 · arithmetic
+󷝂	粒子 · particle
+󷌒	繁衍 · reproduce
+󷞽	兴人长波红 · Xing long-wave red
+󷔅	淡水味的 · freshwater-flavored
+󷒳	细胞 · cell
+󷗭	兴人绿外线 · radiation beyond Xing green
+󷞛	网 · net
+󷌇	解雇 · dismiss from employment
+󷠩	黏的 · sticky
+󷗢	体腔 · body cavity
+󷕂	腔吸 · draw water into the body cavity
+󷕁	腔喷 · expel water from the body cavity
+󷕀	腔管 · water-exchange tube
+󷡗	高压硬冰 · dense high-pressure ice
+󷈪	剧场 · theater
+󷃣	藻芽 · algal shoot
+󷍅	贵族继承人 · heir to noble rank
+󷈨	图书馆 · library
+󷅑	非实复数 · nonreal complex number
+󷓻	蛋糕 · cake
+󷆑	螺旋桨 · propeller
+󷔈	血味的 · blood-flavored
+󷒉	堡垒 · fortress
+󷌑	解放 · emancipate
+󷕵	计算学 · computational science
+󷌓	计算者 · person performing a calculation
+󷟓	设陷阱 · set a trap
+󷕤	证明 · prove
+󷘍	词类 · part of speech
+󷚯	试玩版 · game demo
+󷇁	质数 · prime number
+󷗏	跳舞 · dance
+󷢶	转为衍生体 · transform into a derivative
+󷠥	逆时针 · counterclockwise
+󷕧	逻辑学 · logic
+󷗪	配色 · color scheme
+󷡂	酸性的 · acidic
+󷢺	采集叉形物 · gather fork objects
+󷕺	量子力学 · quantum mechanics
+󷡩	钙 · calcium
+󷡪	钠 · sodium
+󷡨	铀 · uranium
+󷌦	铁匠 · blacksmith
+󷡦	铝 · aluminum
+󷉱	星海 · Sea of Stars
+󷓺	锅烹热食 · pan-cooked food
+󷆯	锻造 · forge
+󷎂	镜 · mirror
+󷡧	镭 · radium
+󷃢	长成的海草 · mature seaweed
+󷉸	陨石 · meteorite
+󷒶	精液 · seminal fluid
+󷅠	集合 · set
+󷒲	雌性生殖器 · female reproductive organ
+󷒷	含卵生殖液 · egg-bearing reproductive fluid
+󷗑	雕像 · statue
+󷡖	雪 · snow
+󷠮	海水 · seawater
+󷗀	拙劣的艺术 · poor art
+󷍇	革命 · revolution
+󷍈	革命军 · revolutionary army
+󷠦	顺时针 · clockwise
+󷡷	频率 · frequency
+󷗉	自然风景 · natural scenery
+󷛝	食藻肉用鱼 · algae-eating food fish
+󷛡	养殖场 · aquaculture farm
+󷝤	骨 · bone
+󷔂	鱼肉味的 · fish-flavored
+󷉯	黑洞 · black hole
+󷛴	龙 · dragon

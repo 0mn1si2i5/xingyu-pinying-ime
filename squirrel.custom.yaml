@@ -1,0 +1,5 @@
+patch:
+  "style/font_face": "PingFang SC, Xingyu Sans Text"
+  "style/label_font_face": "PingFang SC"
+  "style/comment_font_face": "PingFang SC"
+  "style/font_point": 20

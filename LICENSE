@@ -1,0 +1,30 @@
+# 许可边界说明
+
+本发布包（或独立仓库）由两类不同权利归属的文件组成，请分别遵守对应条款：
+
+1. **原创代码、Rime 输入法配置与原创说明文档**：适用下方的 **MIT License**。
+2. **字体二进制文件（`*.ttf` / `*.woff2`）及涉及游戏字形的素材**：**不适用 MIT 许可**，请遵守随附的 [FONT_NOTICE.md](FONT_NOTICE.md) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)（原始字形设计归 Artless Games，仅限个人与非商业玩家使用）。
+
+---
+
+MIT License
+
+Copyright (c) 2026 Xingyu Translator contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

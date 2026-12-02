@@ -1,0 +1,41 @@
+schema:
+  schema_id: xingyu
+  name: 兴语拼英
+  version: "1.0"
+  description: |
+    《外星来信》兴语 Rime 输入方案，支持汉语拼音（全拼/简拼）与英语词头双向检索。
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [兴语, 西文]
+  - name: xingyu_gloss
+    reset: 1
+    states: [隐藏释义, 显示释义]
+engine:
+  processors: [ascii_composer, recognizer, key_binder, speller, punctuator, selector, navigator, express_editor]
+  segmentors: [ascii_segmentor, matcher, abc_segmentor, punct_segmentor, fallback_segmentor]
+  translators: [punct_translator, table_translator]
+  filters: [simplifier@xingyu_gloss, uniquifier]
+menu:
+  page_size: 8
+speller:
+  alphabet: zyxwvutsrqponmlkjihgfedcba
+  delimiter: " '"
+translator:
+  dictionary: xingyu
+  enable_completion: true
+  enable_sentence: false
+  enable_user_dict: true
+  enable_encoder: false
+xingyu_gloss:
+  opencc_config: xingyu_gloss.json
+  option_name: xingyu_gloss
+  tips: all
+  show_in_comment: true
+  comment_format: ["xform/^/ /"]
+punctuator:
+  import_preset: default
+key_binder:
+  import_preset: default
+recognizer:
+  import_preset: default

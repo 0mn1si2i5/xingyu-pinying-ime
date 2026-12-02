@@ -1,0 +1,18 @@
+{
+  "name": "兴语释义",
+  "segmentation": {
+    "type": "mmseg",
+    "dict": {
+      "type": "text",
+      "file": "xingyu_gloss.txt"
+    }
+  },
+  "conversion_chain": [
+    {
+      "dict": {
+        "type": "text",
+        "file": "xingyu_gloss.txt"
+      }
+    }
+  ]
+}
