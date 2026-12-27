@@ -1,7 +1,8 @@
 schema:
   schema_id: xingyu
   name: 兴语拼英
-  version: "1.0"
+  dependencies: [xingyu_p1]
+  version: "1.1"
   description: |
     《外星来信》兴语 Rime 输入方案，支持汉语拼音（全拼/简拼）与英语词头双向检索。
 switches:
@@ -14,7 +15,7 @@ switches:
 engine:
   processors: [ascii_composer, recognizer, key_binder, speller, punctuator, selector, navigator, express_editor]
   segmentors: [ascii_segmentor, matcher, abc_segmentor, punct_segmentor, fallback_segmentor]
-  translators: [punct_translator, table_translator]
+  translators: [punct_translator, table_translator, table_translator@xingyu_p1]
   filters: [simplifier@xingyu_gloss, uniquifier]
 menu:
   page_size: 8
@@ -27,6 +28,8 @@ translator:
   enable_sentence: false
   enable_user_dict: true
   enable_encoder: false
+xingyu_p1:
+  __include: xingyu_p1.schema:/translator
 xingyu_gloss:
   opencc_config: xingyu_gloss.json
   option_name: xingyu_gloss

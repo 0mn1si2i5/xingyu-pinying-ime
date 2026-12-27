@@ -1,0 +1,5 @@
+patch:
+  "schema/dependencies/@next": xingyu_p1
+  "engine/translators/@next": table_translator@xingyu_p1
+  xingyu_p1:
+    __include: xingyu_p1.schema:/translator

@@ -1,0 +1,14 @@
+# 随兴语拼英自动编译，无需在方案菜单中单独添加。
+schema:
+  schema_id: xingyu_p1
+  name: 兴语新增七字
+  version: "1.1"
+speller:
+  alphabet: zyxwvutsrqponmlkjihgfedcba
+translator:
+  dictionary: xingyu_p1
+  enable_completion: true
+  enable_sentence: false
+  enable_user_dict: true
+  enable_encoder: false
+  initial_quality: -50

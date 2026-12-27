@@ -1342,3 +1342,10 @@
 󷔂	鱼肉味的 · fish-flavored
 󷉯	黑洞 · black hole
 󷛴	龙 · dragon
+󷅚	有用的 · useful
+󷅛	无用的 · useless
+󷅜	危险 · danger
+󷅝	安全 · safety
+󷔸	回忆 · recall
+󷘙	信使 · messenger
+󷔊	咬 · bite

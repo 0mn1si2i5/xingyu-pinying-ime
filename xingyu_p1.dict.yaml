@@ -1,0 +1,31 @@
+---
+name: xingyu_p1
+version: "1.1"
+sort: by_weight
+use_preset_vocabulary: false
+...
+󷅝	anquan	1000
+󷅝	aq	900
+󷔊	bite	1000
+󷅜	danger	1000
+󷔸	huiyi	1000
+󷔸	hy	900
+󷘙	messenger	1000
+󷔸	recall	1000
+󷅝	safe	1000
+󷅝	safety	1000
+󷅚	useful	1000
+󷅛	useless	1000
+󷅜	weixian	1000
+󷅛	wuyong	1000
+󷅛	wuyongde	1000
+󷅜	wx	900
+󷅛	wy	900
+󷅛	wyd	900
+󷘙	xinshi	1000
+󷘙	xs	900
+󷔊	yao	900
+󷅚	youyong	1000
+󷅚	youyongde	1000
+󷅚	yy	900
+󷅚	yyd	900

@@ -1,0 +1,57 @@
+{
+  "profile": "xy-27436188-p1",
+  "upstream": "windlandneko/xingyu@v1.4",
+  "build": "27436188",
+  "status": "provisional",
+  "entries": [
+    {
+      "id": "s-746ed71a2e4e",
+      "term": "有用的",
+      "en": "useful",
+      "block": "yes",
+      "codepoint": "U+F715A"
+    },
+    {
+      "id": "s-2fb2140fea4a",
+      "term": "无用的",
+      "en": "useless",
+      "block": "yes",
+      "codepoint": "U+F715B"
+    },
+    {
+      "id": "s-fdbc868136e2",
+      "term": "危险",
+      "en": "danger",
+      "block": "yes",
+      "codepoint": "U+F715C"
+    },
+    {
+      "id": "s-5ac65ac9a612",
+      "term": "安全",
+      "en": "safety",
+      "block": "yes",
+      "codepoint": "U+F715D"
+    },
+    {
+      "id": "s-4ba853eda9a4",
+      "term": "回忆",
+      "en": "recall",
+      "block": "think",
+      "codepoint": "U+F7538"
+    },
+    {
+      "id": "s-f9491ddacc3c",
+      "term": "信使",
+      "en": "messenger",
+      "block": "word",
+      "codepoint": "U+F7619"
+    },
+    {
+      "id": "s-6bd7e5395192",
+      "term": "咬",
+      "en": "bite",
+      "block": "mouth",
+      "codepoint": "U+F750A"
+    }
+  ]
+}
